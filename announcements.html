@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HMA Announcements</title>
+</head>
+<body style="background-color: #f0f4f8; font-family: 'Segoe UI', sans-serif; padding: 40px; margin: 0;">
+
+    <div style="max-width: 800px; margin: auto;">
+        <h1 style="color: #1e3a8a; text-align: center; margin-bottom: 40px;">School Announcements</h1>
+
+        {% for item in news %}
+        <div style="background: white; padding: 25px; border-radius: 15px; margin-bottom: 20px; border-left: 10px solid #1e3a8a; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+            <h3 style="color: #1e3a8a; margin-top: 0; text-transform: uppercase;">{{ item.title }}</h3>
+            <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 10px 0;">
+            <p style="color: #4b5563; line-height: 1.6; font-size: 1.1rem;">{{ item.content }}</p>
+        </div>
+        {% endfor %}
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="/student_hub" style="color: #1e3a8a; text-decoration: none; font-weight: bold;">← Back to Student Hub</a>
+        </div>
+    </div>
+
+</body>
+</html>

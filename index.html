@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HMA Portal</title>
+</head>
+<body style="background-color: #f0f4f8; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;">
+
+    <div style="background: white; padding: 50px; border-radius: 30px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); width: 100%; max-width: 400px; text-align: center;">
+        
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="HMA Logo" style="width: 130px; margin-bottom: 25px;">
+
+        <h1 style="color: #1e3a8a; margin-bottom: 10px; font-size: 2rem;">HMA Hub</h1>
+        <p style="color: #64748b; margin-bottom: 35px;">Welcome to Haile-Manas Academy. <br>Please select your role to continue:</p>
+
+        <a href="/login" style="display: block; background: #1e3a8a; color: white; padding: 18px; border-radius: 12px; text-decoration: none; font-weight: bold; margin-bottom: 15px; font-size: 1.1rem; transition: 0.3s;">
+            Current Student
+        </a>
+        
+        <a href="/visitor" style="display: block; background: #f1f5f9; color: #1e3a8a; padding: 18px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 1.1rem; transition: 0.3s;">
+            Visitor
+        </a>
+
+        
+    </div>
+
+</body>
+</html>

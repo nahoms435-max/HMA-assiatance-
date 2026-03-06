@@ -1,0 +1,48 @@
+/* Styling for the HMA Visitors Page */
+body {
+    background-color: #f0fdfa; /* Soft teal background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2d3748;
+    margin: 0;
+    padding: 0;
+}
+
+.visitor-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.video-frame {
+    width: 100%;
+    border: 5px solid #008080;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 8px 20px rgba(0, 128, 128, 0.2);
+}
+
+.quote-text {
+    font-size: 1.4em;
+    font-style: italic;
+    color: #005f5f;
+    margin: 30px 0;
+    line-height: 1.5;
+}
+
+.btn-home {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #008080;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: transform 0.2s;
+}
+
+.btn-home:hover {
+    transform: scale(1.05);
+}

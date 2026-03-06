@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HMA Visitor Info</title>
+</head>
+<body style="background-color: #f8fafc; margin: 0; font-family: 'Segoe UI', sans-serif; display: flex; flex-direction: column; align-items: center; padding: 40px;">
+
+    <img src="{{ url_for('static', filename='logo.png') }}" alt="HMA Logo" style="width: 140px; margin-bottom: 20px;">
+
+    <h1 style="color: #1e3a8a; margin-bottom: 25px;">Visitor Information</h1>
+
+    <div style="background: white; width: 90%; max-width: 800px; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-left: 10px solid #1e3a8a; margin-bottom: 30px;">
+        <h3 style="color: #1e3a8a; margin-top: 0;">📋 School Rules</h3>
+        <ul style="color: #334155; line-height: 1.8; font-size: 1.1rem;">
+            <li>Respect all staff and students at all times.</li>
+            <li>Punctuality is mandatory for all sessions.</li>
+            <li>Students must attend whole school meeting.</li>
+            <li>Students are expected to be in their seats, ready to learn, 5 minutes before every session or assembly begins.</li>
+            <li>Students must maintain the cleanliness of the dorms.</li>
+            <li>The school uniform must be worn with pride during academic hours. It represents our identity as scholars.</li>
+        </ul>
+    </div>
+
+    <div style="background: white; width: 90%; max-width: 800px; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid #e2e8f0;">
+        
+        <h3 style="color: #1e3a8a;">Watch Our Campus</h3>
+        <video controls style="width: 100%; border-radius: 15px; margin-bottom: 30px; background: black;">
+            <source src="{{ url_for('static', filename='hma_video.mp4') }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <h3 style="color: #1e3a8a;">Our Location</h3>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3932.181816086745!2d39.492813674644095!3d9.648029490440307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1646974c27a12527%3A0xe00699bc79df6ac1!2sHaile-Manas%20Academy%20(HMA)%20%7C%20%E1%8B%ሀ%E1%8B%AD%E1%8B%B2%E1%8B%9A%E1%8B%B3%E1%8A%A0%E1%8A%AB%E1%8B%B0%E1%8A%A9!5e0!3m2!1sen!2set!4v1700000000000!5m2!1sen!2set" 
+            width="100%" height="450" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+
+    <a href="/" style="margin-top: 30px; color: #1e3a8a; text-decoration: none; font-weight: bold;">← Back to Home</a>
+</body>
+</html>
